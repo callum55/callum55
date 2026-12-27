@@ -20,7 +20,7 @@ I'm an AI engineer in the UK. I build multi-agent pipelines, internal AI tools a
 
 **Outside work:** cat dad to Teddy, and always tinkering with my home lab
 
-🚀 Just Past Mars (https://justpastmars.com): a free daily trivia game that I built with TypeScript and Cloudflare Workers.
+🚀 **[Just Past Mars](https://justpastmars.com):** a free daily trivia game I made for fun, built with AI agents in about two days. One agent wrote the questions and two more answered them blind, which caught 37 that needed fixing. [How I built it →](https://callumlindsey.com/just-past-mars/)
 
 <a href="https://callumlindsey.com"><img src="assets/btn-website.svg" height="54" alt="Website"></a>
 <a href="https://www.linkedin.com/in/callumlindsey/"><img src="assets/btn-linkedin.svg" height="54" alt="LinkedIn"></a>
