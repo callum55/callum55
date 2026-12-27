@@ -16,12 +16,14 @@ I'm an AI engineer in the UK. I build multi-agent pipelines, internal AI tools a
 
 <a href="https://github.com/callum55/public"><img align="right" src="https://raw.githubusercontent.com/callum55/public/main/teddy-gifs/teddy-hot-chocolate.gif" width="300" alt="Teddy the cat sniffs his hot chocolate"></a>
 
-**Before AI:** test automation and Dynamics 365 development
+**Outside work:** cat dad to Teddy, tinkering with my home lab, and always working on some fun project
 
-**Outside work:** cat dad to Teddy, and always tinkering with my home lab
-
-**My game:** [Just Past Mars](https://justpastmars.com), a free daily trivia game I built with AI agents in about two days. One agent wrote the questions and two more answered them blind, which caught 37 that needed fixing. [How&nbsp;I&nbsp;built&nbsp;it&nbsp;→](https://callumlindsey.com/just-past-mars/)
+**My game:** [Just Past Mars](https://justpastmars.com), a free daily trivia game I built with AI agents. [How&nbsp;I&nbsp;built&nbsp;it&nbsp;→](https://callumlindsey.com/just-past-mars/)
 
 <a href="https://callumlindsey.com"><img src="assets/btn-website.svg" height="54" alt="Website"></a>
 <a href="https://www.linkedin.com/in/callumlindsey/"><img src="assets/btn-linkedin.svg" height="54" alt="LinkedIn"></a>
 <a href="https://justpastmars.com"><img src="assets/btn-game.svg" height="54" alt="Play Just Past Mars"></a>
+
+<br clear="all">
+
+<a href="https://justpastmars.com"><img src="assets/game.webp" width="100%" alt="Just Past Mars: a cat climbs into a rocket in the garden, then flies past Mars, Saturn and the stars"></a>
