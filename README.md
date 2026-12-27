@@ -18,7 +18,7 @@ I'm an AI engineer in the UK. I build multi-agent pipelines, internal AI tools a
 
 **Outside work:** cat dad to Teddy, tinkering with my home lab, and always working on some fun project
 
-**My game:** [Just Past Mars](https://justpastmars.com), a free daily trivia game I built with AI agents. [How&nbsp;I&nbsp;built&nbsp;it&nbsp;→](https://callumlindsey.com/just-past-mars/)
+**My game:** [Just Past Mars](https://justpastmars.com), a free daily trivia game, and [how I built it with AI agents](https://callumlindsey.com/just-past-mars/)
 
 <a href="https://callumlindsey.com"><img src="assets/btn-website.svg" height="54" alt="Website"></a>
 <a href="https://www.linkedin.com/in/callumlindsey/"><img src="assets/btn-linkedin.svg" height="54" alt="LinkedIn"></a>
