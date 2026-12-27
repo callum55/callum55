@@ -23,4 +23,3 @@ I'm an AI engineer in the UK. I build multi-agent pipelines, internal AI tools a
 <a href="https://callumlindsey.com"><img src="assets/btn-website.svg" height="54" alt="Website"></a>
 <a href="https://www.linkedin.com/in/callumlindsey/"><img src="assets/btn-linkedin.svg" height="54" alt="LinkedIn"></a>
 <a href="https://justpastmars.com"><img src="assets/btn-game.svg" height="54" alt="Play Just Past Mars"></a>
-<a href="https://callumlindsey.com/just-past-mars/"><img src="assets/btn-how.svg" height="54" alt="How I built Just Past Mars"></a>
