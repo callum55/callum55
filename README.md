@@ -16,7 +16,7 @@ I'm an AI engineer in the UK. I build multi-agent pipelines, internal AI tools a
 
 <p>
 <img src="assets/card-outside-light.svg" width="262" alt="Outside work: cat dad to Teddy, tinkering with my home lab, and always working on some fun project">
-<a href="https://justpastmars.com"><img src="assets/card-game-light.svg" width="262" alt="My game: Just Past Mars, a free daily trivia game I built with AI agents"></a>
+<a href="https://justpastmars.com"><img src="assets/card-game-light.svg" width="262" alt="My game: Just Past Mars, a free daily trivia game I built"></a>
 <a href="https://github.com/callum55/public"><img src="https://raw.githubusercontent.com/callum55/public/main/teddy-gifs/teddy-hot-chocolate.gif" width="262" alt="Teddy the cat sniffs his hot chocolate"></a>
 </p>
 
