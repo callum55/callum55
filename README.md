@@ -14,14 +14,13 @@ I'm an AI engineer in the UK. I build multi-agent pipelines, internal AI tools a
 
 <img src="assets/about-light.svg" height="52" alt="A bit more">
 
-<a href="https://github.com/callum55/public"><img align="right" src="https://raw.githubusercontent.com/callum55/public/main/teddy-gifs/teddy-hot-chocolate.gif" width="300" alt="Teddy the cat sniffs his hot chocolate"></a>
-
-**Outside work:** cat dad to Teddy, tinkering with my home lab, and always working on some fun project
-
-**My game:** Just Past Mars, a free daily trivia game I [built with AI agents](https://callumlindsey.com/just-past-mars/)
+<p>
+<img src="assets/card-outside-light.svg" width="262" alt="Outside work: cat dad to Teddy, tinkering with my home lab, and always working on some fun project">
+<a href="https://justpastmars.com"><img src="assets/card-game-light.svg" width="262" alt="My game: Just Past Mars, a free daily trivia game I built with AI agents"></a>
+<a href="https://github.com/callum55/public"><img src="https://raw.githubusercontent.com/callum55/public/main/teddy-gifs/teddy-hot-chocolate.gif" width="262" alt="Teddy the cat sniffs his hot chocolate"></a>
+</p>
 
 <a href="https://callumlindsey.com"><img src="assets/btn-website.svg" height="54" alt="Website"></a>
 <a href="https://www.linkedin.com/in/callumlindsey/"><img src="assets/btn-linkedin.svg" height="54" alt="LinkedIn"></a>
 <a href="https://justpastmars.com"><img src="assets/btn-game.svg" height="54" alt="Play Just Past Mars"></a>
-
-<br clear="all"><a href="https://justpastmars.com"><img src="assets/game.webp" width="100%" alt="Just Past Mars, a free daily trivia game: the title picture, with the rocket"></a>
+<a href="https://callumlindsey.com/just-past-mars/"><img src="assets/btn-how.svg" height="54" alt="How I built Just Past Mars"></a>
